@@ -1,0 +1,23 @@
+# RSS Daily Digest - Feed Configuration
+# Add your RSS/Atom feed URLs here
+
+feeds:
+  # Technology News
+  - https://feeds.feedburner.com/oreilly/radar
+  - https://blog.codinghorror.com/rss/
+  - https://martinfowler.com/feed.atom
+  
+  # Python & Programming
+  - https://realpython.com/feed/
+  - https://blog.python.org/feeds/posts/default
+  - https://www.python.org/jobs/feed/rss/
+  
+  # Web Development
+  - https://css-tricks.com/feed/
+  - https://alistapart.com/main/feed/
+  - https://www.smashingmagazine.com/feed/
+  
+  # General Tech
+  - https://techcrunch.com/feed/
+  - https://arstechnica.com/feed/
+  - https://www.theverge.com/rss/index.xml

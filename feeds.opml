@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>RSS Daily Digest Feeds</title>
+    <dateCreated>Mon, 01 Jan 2024 00:00:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Technology News" title="Technology News">
+      <outline text="O'Reilly Radar" xmlUrl="https://feeds.feedburner.com/oreilly/radar" type="rss"/>
+      <outline text="Coding Horror" xmlUrl="https://blog.codinghorror.com/rss/" type="rss"/>
+      <outline text="Martin Fowler" xmlUrl="https://martinfowler.com/feed.atom" type="rss"/>
+    </outline>
+    <outline text="Python & Programming" title="Python & Programming">
+      <outline text="Real Python" xmlUrl="https://realpython.com/feed/" type="rss"/>
+      <outline text="Python Blog" xmlUrl="https://blog.python.org/feeds/posts/default" type="rss"/>
+      <outline text="Python Jobs" xmlUrl="https://www.python.org/jobs/feed/rss/" type="rss"/>
+    </outline>
+    <outline text="Web Development" title="Web Development">
+      <outline text="CSS-Tricks" xmlUrl="https://css-tricks.com/feed/" type="rss"/>
+      <outline text="A List Apart" xmlUrl="https://alistapart.com/main/feed/" type="rss"/>
+      <outline text="Smashing Magazine" xmlUrl="https://www.smashingmagazine.com/feed/" type="rss"/>
+    </outline>
+    <outline text="General Tech" title="General Tech">
+      <outline text="TechCrunch" xmlUrl="https://techcrunch.com/feed/" type="rss"/>
+      <outline text="Ars Technica" xmlUrl="https://arstechnica.com/feed/" type="rss"/>
+      <outline text="The Verge" xmlUrl="https://www.theverge.com/rss/index.xml" type="rss"/>
+    </outline>
+  </body>
+</opml>
